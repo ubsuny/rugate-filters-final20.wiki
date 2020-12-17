@@ -1,10 +1,10 @@
-Welcome to the rugate-filters-final20 wiki!
+# Welcome to the rugate-filters-final20 wiki!
 
 This project is to fulfill the requirement of Computational Physics class (PHY505), University at Buffalo (Fall 2020).
 
 # What are Rugate filters?
 
-* Rugate filters are usually defined as optical coatings that present a continuous variation of refractive index in the direction perpendicular to the film plane. The rugate filters are used to selectively get specific wavelength ranges of light in reflection. The variation in different refractive index is periodic like sinusoidal waves. In this study, we are only going to look at the reflective index profiles using sine waves.
+Rugate filters are usually defined as optical coatings that present a continuous variation of refractive index in the direction perpendicular to the film plane. The rugate filters are used to selectively get specific wavelength ranges of light in reflection. The variation in different refractive index is periodic like sinusoidal waves. In this study, we are only going to look at the reflective index profiles using sine waves.
  
 The variation through out the optical thickness of the coating is a sine wave refractive index profile, which is described by:
 
@@ -19,10 +19,22 @@ where,
 
 P = period of the sine wave in optical thickness
 
-* A remarkable thing about the rugate filters is that the wavelength that we want to be reflected is given by twice the period of the sine wave in optical thickness.
+A remarkable thing about the rugate filters is that the wavelength that we want to be reflected is given by twice the period of the sine wave in optical thickness.
 So,
 
 <img src="https://latex.codecogs.com/png.latex?\lambda = 2P"/>
+
+***
+
+# Spectral response of the rugate filters
+
+With the continuous refractive index profile, the spectral response of the rugate filter can be analyzed. There are several analytical approaches to get the reflectance profile for the wavelength spectrum. There are methods like the inverse Fourier transfer method, coupled-wave theory, transfer matrix method, etc. But here we are using the transfer matrix method (TMM) because it is easy to understand and you don't need to have a physics background.
+
+## transfer matrix method for multilayer coating
+[[/images/multilayer.png|ALT TEXT]]
+
+All we need to understand is the matrix 
+
 
 
 
@@ -33,3 +45,11 @@ So,
 2. Gunning, William J., Randolph L. Hall, Frank J. Woodberry, William H. Southwell, and Natalie S. Gluck. "Codeposition of continuous composition rugate filters." Applied optics 28, no. 14 (1989): 2945-2948.
 
 3. Byrnes, Steven J. "Multilayer optical calculations." arXiv preprint arXiv:1603.02720 (2016).
+
+4. Johnson, Walter E., and Robert L. Crane. "Introduction to rugate filter technology." In Inhomogeneous and Quasi-Inhomogeneous Optical Coatings, vol. 2046, pp. 88-108. International Society for Optics and Photonics, 1993.
+
+5. Rahmlow Jr, Thomas D., and Jeanne E. Lazo-Wasem. "Rugate and discrete hybrid filter designs." In Optical Thin Films V: New Developments, vol. 3133, pp. 25-35. International Society for Optics and Photonics, 1997.
+
+6. Acquaroli, Leandro N. "Matrix method for thin film optics." arXiv preprint arXiv:1809.07708 (2018).
+
+7. Macleod, H. Angus. Thin-film optical filters. CRC press, 2017.
