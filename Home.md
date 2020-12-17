@@ -31,7 +31,22 @@ So,
 With the continuous refractive index profile, the spectral response of the rugate filter can be analyzed. There are several analytical approaches to get the reflectance profile for the wavelength spectrum. There are methods like the inverse Fourier transfer method, coupled-wave theory, transfer matrix method, etc. But here we are using the transfer matrix method (TMM) because it is easy to understand and you don't need to have a physics background.
 
 ## transfer matrix method for multilayer coating
-[[/images/multilayer.png|ALT TEXT]]
+[[/images/multilayer.png]]
+
+Here we treat the rugate filter as a discrete set of multiple layers. The image above shows how to consider light waves in a multilayer coating. Here, the amplitude of forwarding waves is called 'v', and the amplitude of backwarding waves is called 'w'. The wave entering the first layer has v=1 and w=r (reflected) and the wave going out from the last layer has v=t (transmitted) and w=0. The refractive index is denoted by N and there are n layers.
+
+We now define the phase factor as follows.
+[[/images/delta.png]]
+
+Now we can express the waves coming from both sides by the following equation.[[/images/eqs.png]]
+
+In the matrix form, for layer 1 to N-1, it can be represented as,[[/images/mat_eq.png]]
+
+where M is given by,
+[[/images/M.png]]
+
+We can use the entering and exiting wave information for the first (N=0) and last (N) layer.
+[[/images/M_tilde.png]]
 
 All we need to understand is the matrix 
 
