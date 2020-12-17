@@ -45,6 +45,10 @@ In the matrix form, for layer 1 to N-1, it can be represented as,[[/images/mat_e
 where M is given by,
 [[/images/M.png]]
 
+Here we need the reflection and transmission coefficients used in the equation for M. They can be derived from Fresnel's equations for 'p' or 's' polrizations.
+
+[[/images/r_t.png]]
+
 We can use the entering and exiting wave information for the first (N=0) and last (N) layer.
 [[/images/M_tilde.png]]
 
@@ -52,7 +56,9 @@ Now we can combine the above equations to find the reflected wave amplitude (r) 
 [[/images/final_eq.png]]
 
 
-
+The reflected and transmitted power can be given by,
+[[/images/T.png]]
+[[/images/R.png]]
 
 
 # References:
