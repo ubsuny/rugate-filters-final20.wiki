@@ -48,7 +48,9 @@ where M is given by,
 We can use the entering and exiting wave information for the first (N=0) and last (N) layer.
 [[/images/M_tilde.png]]
 
-All we need to understand is the matrix 
+Now we can combine the above equations to find the reflected wave amplitude (r) and transmitted wave amplitude (t) as,
+[[/images/final_eq.png]]
+
 
 
 
